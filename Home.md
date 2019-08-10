@@ -9,5 +9,5 @@ It is not recommended to use the EA if STOPLEVEL on GBPJPY exceeds 20 pips.
 Parameters
 FUNDA - buying and selling if "0", buying only if "1" and selling only if "-1".
 magic - set magic number.
-lots1 - set the num
+
 
